@@ -24,8 +24,6 @@
 
         img {
             width: 100px;
-            height: 100px;
-            object-fit: cover;
             border-radius: 50%;
         }
 
@@ -33,7 +31,6 @@
             color: #001f5b;
             display: block;
             margin: 5px;
-            text-decoration: none;
         }
     </style>
 
@@ -44,24 +41,24 @@
 <h1>Faculty Directory</h1>
 
 <div class="card">
-    <img src="/images/staff1.jpg" alt="Dr Brown">
-    <p><strong>Dr. Robert Brown</strong></p>
+    <img src="/images/teacher1.jpg">
+    <p><strong>Dr. Robert Brown (HOD)</strong></p>
     <a href="tel:8761234567">Call</a>
-    <a href="mailto:brown@ucc.edu.jm">Email</a>
+    <a href="mailto:robert.brown@ucc.edu.jm">Email</a>
 </div>
 
 <div class="card">
-    <img src="/images/staff2.jpg" alt="Jane Smith">
+    <img src="/images/teacher2.jpg">
     <p><strong>Mrs. Jane Smith</strong></p>
     <a href="tel:8769876543">Call</a>
-    <a href="mailto:smith@ucc.edu.jm">Email</a>
+    <a href="mailto:jane.smith@ucc.edu.jm">Email</a>
 </div>
 
 <div class="card">
-    <img src="/images/staff3.jpg" alt="John Smith">
-    <p><strong>Mr. John Smith</strong></p>
+    <img src="/images/teacher3.jpg">
+    <p><strong>Mr. John Williams</strong></p>
     <a href="tel:8765551111">Call</a>
-    <a href="mailto:john@ucc.edu.jm">Email</a>
+    <a href="mailto:john.williams@ucc.edu.jm">Email</a>
 </div>
 
 <br>
